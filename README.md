@@ -3,7 +3,7 @@
 > **Power BI financial analytics dashboard evaluating revenue, operating expenses, net profit, and margin health across business segments.**
 
 ## 🖼️ Project Preview
-![Financial Performance & Profit Analysis Preview](project-preview.png)
+![Financial Performance & Profit Analysis Preview](project-preview.jpg)
 
 ## 📌 Project Overview & Objective
 - **Problem Statement:** Financial figures spread across expense and revenue logs made it difficult to spot cost leakage and margin shifts early.
